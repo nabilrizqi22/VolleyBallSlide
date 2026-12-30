@@ -3,7 +3,7 @@ import { makePdf } from './makePdf.js'
 import { buildBracket, TREE } from './bracket.js'
 import { TEAM_BY_ID } from '../data/teams.js'
 
-const PAGE_COUNT = 14
+const PAGE_COUNT = 32 // 1-14 technical meeting, 15-32 peraturan detail
 const BRACKET_PAGE = 7 // indeks mulai dari 0
 const FONT = 'Carlito, Calibri, Arial, sans-serif'
 const pageUrl = (i) => `${import.meta.env.BASE_URL}pdf/page-${String(i + 1).padStart(2, '0')}.jpg`

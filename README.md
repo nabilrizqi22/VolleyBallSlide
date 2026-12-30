@@ -16,7 +16,7 @@ npm run preview # mencoba hasil build
 ## Struktur
 
 ```
-public/pdf/        halaman PDF bergaya PPT (dipakai tombol Export PDF)
+public/pdf/        halaman PDF: 01-14 technical meeting, 15-32 peraturan detail (dipakai tombol Export PDF)
 src/
   assets/images/   logo dan poster
   components/      layout (Slide, DeckControls, Brand) dan ui (BracketTree, Reveal, CountUp)
